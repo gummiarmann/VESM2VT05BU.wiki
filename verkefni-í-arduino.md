@@ -1,1 +1,1 @@
-[hér](https://github.com/gummiarmann/VESM2VT05BU/blob/master/k%C3%B3%C3%B0inn) er kóðinn
+smelltu [hér](https://github.com/gummiarmann/VESM2VT05BU/blob/master/k%C3%B3%C3%B0inn) fyrir kóðann
